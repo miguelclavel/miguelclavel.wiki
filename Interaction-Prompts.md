@@ -1,5 +1,7 @@
 A page can be completely correct and still feel flat. The gap between flat and expensive is usually a few small moments where the page notices you're there. These three are on [miguelclavel.com](https://miguelclavel.com/?utm_source=github&utm_medium=wiki). Each comes with the exact prompt: copy it as it is and paste it into Claude or any AI coding tool.
 
+**The full set lives in [interaction-recipes](https://github.com/miguelclavel/interaction-recipes):** ten recipes with recordings, and [live demos](https://miguelclavel.github.io/interaction-recipes/) of these three. The footer game has its own repo, [pixel-run-game](https://github.com/miguelclavel/pixel-run-game).
+
 ## A name where every letter reacts on its own
 
 I wanted the first thing you touch on the page to feel alive, without turning my own name into a toy. So the rule was simple: react to the exact letter under your mouse, never the whole word.
