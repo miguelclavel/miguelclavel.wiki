@@ -1,4 +1,7 @@
-![Miguel Clavel, Senior Product Designer](https://raw.githubusercontent.com/miguelclavel/miguelclavel/main/assets/banner-light.svg?sanitize=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miguelclavel/miguelclavel/main/assets/banner-dark.svg?sanitize=true">
+  <img src="https://raw.githubusercontent.com/miguelclavel/miguelclavel/main/assets/banner-light.svg?sanitize=true" width="100%" alt="Miguel Clavel, Senior Product Designer. Fintech, insurance and credit.">
+</picture>
 
 Senior Product Designer at U.S. News & World Report. I work in fintech, on insurance quotes, credit cards and loans, where getting it wrong costs someone real money or real time. Ten years in design, the last four here.
 
