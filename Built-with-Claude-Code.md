@@ -16,7 +16,7 @@ This one is inspired by Claude's interface. Instead of scrolling through project
 
 Visitor logging is kept small on purpose: no IP addresses, contact details are removed, and nothing a visitor types is saved unless they send it as a question.
 
-**How it's made:** designed in Claude Design, built with Claude Code, running on Cloudflare Workers with a D1 database for the question log.
+**How it's made:** designed in Claude Design, built with Claude Code, running on Cloudflare Workers with a D1 database for the question log. More in [chat-portfolio](https://github.com/miguelclavel/chat-portfolio).
 
 ## miguelclavel.com, rebuilt
 
@@ -30,4 +30,4 @@ Everyone says a portfolio is about the work you show. Three things broke on mine
 
 None of that is design work. All of it decides whether the design work ever gets seen. We polish the case studies and treat the rest as someone else's job, right up until the rest is what's standing between the work and the person you made it for.
 
-The site is one long scroll: my name, the work, the background, the tools I actually use, and a small game at the bottom for anyone who gets that far. The small interactions on it are written up, with their prompts, in [[Interaction Prompts]].
+The site is one long scroll: my name, the work, the background, the tools I actually use, and a small game at the bottom for anyone who gets that far. The small interactions on it are written up, with their prompts, in [[Interaction Prompts]] and [interaction-recipes](https://github.com/miguelclavel/interaction-recipes). The site itself: [miguelclavel.com repo](https://github.com/miguelclavel/miguelclavel.com).
