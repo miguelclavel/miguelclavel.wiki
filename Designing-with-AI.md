@@ -27,3 +27,10 @@ AI failures are rarely loud. The dangerous ones are quiet.
 - **What it left out.** AI answers the prompt. It does not volunteer the risk you forgot to ask about. The gaps are yours to find.
 
 Trust the speed. Audit the substance. Both, always.
+
+## Go deeper
+
+- **[AI UX patterns](https://github.com/miguelclavel/ai-ux-patterns)**: the six principles above turned into seven patterns you can click, with [live demos](https://miguelclavel.github.io/ai-ux-patterns/)
+- **[AI prompts for product designers](https://github.com/miguelclavel/ai-prompts-for-designers)**: ten prompts for research, reviews, copy, experiments, prototypes and case studies, each followed by the checks above
+- **[Claude skills for designers](https://github.com/miguelclavel/claude-skills-for-designers)**: four Claude Code skills built from the same process
+- **[Product design playbook](https://github.com/miguelclavel/product-design-playbook)**: where AI fits in the whole process, from framing to after launch
