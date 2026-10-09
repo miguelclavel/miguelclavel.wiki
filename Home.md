@@ -28,3 +28,11 @@ This wiki is the long version of my GitHub profile. The full case studies, with 
 - **More than 20 phone launches** at BLU Products, every channel running off one set of parts
 - **About 40% less time** on research synthesis with AI assisted workflows
 - Products used by **more than 40 million people a year**
+
+## On GitHub
+
+Everything you can try or copy is gathered at **[miguelclavel.github.io](https://miguelclavel.github.io/)**:
+
+- **Try it live:** [pixel-trail](https://github.com/miguelclavel/pixel-trail), [name-hover](https://github.com/miguelclavel/name-hover), [wave-line](https://github.com/miguelclavel/wave-line), [scroll-into-header](https://github.com/miguelclavel/scroll-into-header), [pixel-dissolve](https://github.com/miguelclavel/pixel-dissolve), [curve-carousel](https://github.com/miguelclavel/curve-carousel), [dark-mode](https://github.com/miguelclavel/dark-mode), [sticker-burst](https://github.com/miguelclavel/sticker-burst), [pixel-run-game](https://github.com/miguelclavel/pixel-run-game), [portfolio-details](https://github.com/miguelclavel/portfolio-details), [ai-ux-patterns](https://github.com/miguelclavel/ai-ux-patterns), [portfolio-chat-starter](https://github.com/miguelclavel/portfolio-chat-starter)
+- **Read and copy:** [product-design-playbook](https://github.com/miguelclavel/product-design-playbook), [ux-research-skills](https://github.com/miguelclavel/ux-research-skills), [claude-skills-for-designers](https://github.com/miguelclavel/claude-skills-for-designers), [ai-prompts-for-designers](https://github.com/miguelclavel/ai-prompts-for-designers), [interaction-recipes](https://github.com/miguelclavel/interaction-recipes)
+- **How my portfolios were built:** [chat-portfolio](https://github.com/miguelclavel/chat-portfolio), [miguelclavel.com](https://github.com/miguelclavel/miguelclavel.com)
